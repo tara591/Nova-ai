@@ -1,1 +1,1 @@
-# NOVA AI FROM ASS
+# nova-ai-android-app
